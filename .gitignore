@@ -1,0 +1,16 @@
+# Visual Studio 임시 및 설정 파일
+.vs/
+*.user
+*.aps
+*.suo
+
+# 빌드 결과물 (컴파일된 파일)
+Debug/
+Release/
+x64/
+x86/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.log
