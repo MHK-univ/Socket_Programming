@@ -5,6 +5,7 @@ VisualStudioVersion = 17.10.35122.118
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Docs", "Docs", "{527C17F9-3603-4BB7-9D56-1055A8DB83DA}"
 	ProjectSection(SolutionItems) = preProject
+		Chapter01_Introduction.md = Chapter01_Introduction.md
 		Docs\Lab_010.md = Docs\Lab_010.md
 		Docs\README.md = Docs\README.md
 	EndProjectSection
